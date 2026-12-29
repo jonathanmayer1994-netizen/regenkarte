@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-29",
+  "models": {
+    "ruc": {
+      "active": false,
+      "wetDays": 0,
+      "trialDays": 0,
+      "gain": null,
+      "reason": "sammelt: 0 von 12 Regentagen",
+      "modelToGauges": {},
+      "table": null
+    },
+    "d2": {
+      "active": false,
+      "wetDays": 0,
+      "trialDays": 0,
+      "gain": null,
+      "reason": "sammelt: 0 von 12 Regentagen",
+      "modelToGauges": {},
+      "table": null
+    }
+  }
+}
