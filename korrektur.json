@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:45Z",
+  "updated": "2026-12-31T23:57Z",
   "models": {
     "ruc": {
       "active": false,
@@ -8,9 +8,9 @@
       "gain": null,
       "reason": "sammelt: 2 von 12 Regentagen",
       "modelToGauges": {
-        "0.1": 1.43,
+        "0.1": 1.44,
         "0.3": 1.31,
-        "1.0": 1.04
+        "1.0": 1.03
       },
       "table": null
     },
@@ -23,7 +23,7 @@
       "modelToGauges": {
         "0.1": 1.44,
         "0.3": 1.38,
-        "1.0": 1.12
+        "1.0": 1.11
       },
       "table": null
     }
