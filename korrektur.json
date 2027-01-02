@@ -1,28 +1,28 @@
 {
-  "updated": "2027-01-02T00:06Z",
+  "updated": "2027-01-02T03:19Z",
   "models": {
     "ruc": {
       "active": false,
-      "wetDays": 3,
+      "wetDays": 4,
       "trialDays": 0,
       "gain": null,
-      "reason": "sammelt: 3 von 12 Regentagen",
+      "reason": "sammelt: 4 von 12 Regentagen",
       "modelToGauges": {
         "0.1": 1.44,
-        "0.3": 1.33,
-        "1.0": 1.12
+        "0.3": 1.34,
+        "1.0": 1.13
       },
       "table": null
     },
     "d2": {
       "active": false,
-      "wetDays": 3,
+      "wetDays": 4,
       "trialDays": 0,
       "gain": null,
-      "reason": "sammelt: 3 von 12 Regentagen",
+      "reason": "sammelt: 4 von 12 Regentagen",
       "modelToGauges": {
-        "0.1": 1.41,
-        "0.3": 1.36,
+        "0.1": 1.42,
+        "0.3": 1.37,
         "1.0": 1.19
       },
       "table": null
